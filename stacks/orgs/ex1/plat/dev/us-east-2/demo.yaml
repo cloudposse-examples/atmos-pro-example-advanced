@@ -21,12 +21,12 @@ components:
       settings:
         gh_runner: ubuntu-latest
       vars:
-        name: lb14
+        name: lb16
 
     cluster:
       vars:
-        name: cluster42
-        cluster_version: "1.14.0"
+        name: cluster21
+        cluster_version: "1.16.0"
 
     # This is used to test Atmos Pro with a slash in the name.
     # Delete me after validation.
@@ -42,4 +42,4 @@ components:
                   inputs:
                     upload: "true"
       vars:
-        name: test-instance-14
+        name: test-instance-1
