@@ -21,7 +21,7 @@ components:
       settings:
         gh_runner: ubuntu-latest
       vars:
-        name: lb15
+        name: lb16
 
     cluster:
       vars:
