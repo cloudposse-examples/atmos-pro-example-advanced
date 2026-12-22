@@ -18,7 +18,7 @@ components:
   terraform:
     load-balancer:
       vars:
-        name: lb8
+        name: lb12
 
     cluster:
       vars:
